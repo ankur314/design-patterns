@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="84172fe7-4c9a-4452-b27a-96fe8efcba82" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Driver.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/behavioral/observer/AuctionItem.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/behavioral/observer/AuditLogger.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/behavioral/observer/BiddingScreenUpdator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/behavioral/observer/EmailNotifier.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/behavioral/observer/PriceEventListener.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/behavioral/observer/problem-statement.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/behavioral/strategy/ExpressShipping.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/behavioral/strategy/FreeShipping.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/behavioral/strategy/ShippingCalculationInterface.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/behavioral/strategy/ShippingService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/behavioral/strategy/ShippingStrategies.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/behavioral/strategy/StandardShipping.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/behavioral/strategy/img.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/behavioral/strategy/problem-statement.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/creational/builder/UserProfile.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/creational/builder/UserProfileBuilder.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/creational/builder/problem-statement.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/creational/factory/Channels.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/creational/factory/EmailSender.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/creational/factory/NotificationFactory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/creational/factory/NotificationInterface.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/creational/factory/PushNotificationSender.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/creational/factory/SMSSender.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/creational/factory/img.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/creational/factory/problem-statement.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/creational/singleton/ConfigurationManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/creational/singleton/problem-statement.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/design-patterns.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/structural/adapter/ILegacyLogger.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/structural/adapter/LegacyLogger.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/structural/adapter/LegacyLoggerAdapter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/structural/adapter/Logger.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/structural/adapter/LoggerInterface.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/structural/adapter/LoggingLevels.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/structural/adapter/problem-statement.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/structural/facade/CodecCompressor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/structural/facade/FileFormat.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/structural/facade/FileReader.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/structural/facade/FileWriter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/structural/facade/ICompressors.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/structural/facade/IFileReader.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/structural/facade/IFileWriter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/structural/facade/MpegCompressor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/structural/facade/OGGCompressor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/structural/facade/VideoConverterFacade.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/structural/facade/problem-statement.md" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Enum" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 4
+}]]></component>
+  <component name="ProjectId" id="35rTzpf0WlGMffLI7E6BFMMekW6" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Driver.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="Driver" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Driver" />
+      <module name="design-patterns" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Driver" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="84172fe7-4c9a-4452-b27a-96fe8efcba82" name="Changes" comment="" />
+      <created>1763867455889</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1763867455889</updated>
+    </task>
+    <servers />
+  </component>
+</project>
